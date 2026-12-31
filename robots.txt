@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://github.io
+
+Sitemap: https://kamrenjohnson-netizen.github.io/codeexpress-studio-v7/sitemap.xml

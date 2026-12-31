@@ -1,8 +1,194 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>CodeExpress Studio v7 (Code Express) — Browser IDE, .exp Language &amp; 3D Studio</title>
-<meta name="description" content="CodeExpress Studio v7 (Code Express) — Free browser IDE, ExpressLang (.exp) plain-English coding language, GPU raymarched 3D studio, Python 3, and coding lessons by Kamren Johnson."/>
-<meta name="keywords" content="CodeExpress, Code Express, CodeExpress Studio v7, ExpressLang, browser IDE, WebGL raymarching, online Python IDE, Kamren Johnson"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CodeExpress Studio v7","alternateName":["Code Express","CodeExpress","CodeExpress IDE","Code Express Studio"],"applicationCategory":"DeveloperApplication","operatingSystem":"Web Browser","url":"https://codeexpress-studio-v7.surge.sh","author":{"@type":"Person","name":"Kamren Johnson"}}</script>
-<style>body{margin:0;min-height:100vh;background:#050814;color:#f8fafc;font-family:system-ui,sans-serif;display:grid;place-items:center;padding:24px;text-align:center}.card{max-width:620px;background:#0f172a;border:2px solid #38bdf8;border-radius:18px;padding:28px}h1{color:#38bdf8;margin-top:0}a.btn{display:inline-block;margin-top:14px;background:linear-gradient(135deg,#38bdf8,#10b981);color:#020617;padding:12px 22px;border-radius:10px;font-weight:900;text-decoration:none}</style>
-</head><body><div class="card"><h1>CodeExpress Studio v7 (Code Express)</h1><p>Zero-install browser IDE, ExpressLang (.exp) plain-English coding language, GPU raymarched 3D Frost Dragon &amp; fractal studio, Python 3, and interactive K–12 coding lessons by Kamren Johnson.</p><a class="btn" href="https://codeexpress-studio-v7.surge.sh">Launch CodeExpress Studio v7 →</a></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeExpress Studio v7 (Code Express) — Browser IDE, ExpressLang (.exp) &amp; 3D Studio</title>
+  <meta name="description" content="CodeExpress Studio v7 (Code Express) by Kamren Johnson — Zero-install browser IDE, ExpressLang (.exp) plain-English coding language, GPU raymarched 3D Frost Dragon &amp; fractal studio, offline Python 3, and interactive K-12 coding lessons." />
+  <meta name="keywords" content="CodeExpress, Code Express, CodeExpress Studio v7, ExpressLang, .exp language, browser IDE, WebGL raymarching, 3D Frost Dragon, online Python IDE, Kamren Johnson" />
+  <meta name="author" content="Kamren Johnson" />
+  <link rel="canonical" href="https://kamrenjohnson-netizen.github.io/codeexpress-studio-v7/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CodeExpress Studio v7 (Code Express) — Browser IDE &amp; 3D Studio" />
+  <meta property="og:description" content="Build games, 3D shaders, and Python apps right in your browser with ExpressLang (.exp) and CodeExpress Studio v7." />
+  <meta property="og:url" content="https://kamrenjohnson-netizen.github.io/codeexpress-studio-v7/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CodeExpress Studio v7",
+    "alternateName": ["Code Express", "CodeExpress", "CodeExpress IDE", "Code Express Studio"],
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web Browser, ChromeOS, Windows, macOS, Linux",
+    "url": "https://codeexpress-studio-v7.surge.sh",
+    "sameAs": [
+      "https://kamrenjohnson-netizen.github.io/codeexpress-studio-v7/",
+      "https://github.com/kamrenjohnson-netizen/codeexpress-studio-v7"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Kamren Johnson"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #0f172a 0%, #050814 70%);
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      padding: 32px 18px 60px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: rgba(15, 23, 42, 0.88);
+      border: 2px solid #38bdf8;
+      border-radius: 22px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      margin-bottom: 28px;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(28px, 4.5vw, 44px);
+      font-weight: 900;
+      color: #f8fafc;
+      margin-bottom: 12px;
+    }
+    h1 span { color: #38bdf8; }
+    .lead {
+      max-width: 680px;
+      margin: 0 auto 24px;
+      color: #cbd5e1;
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.16s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #10b981);
+      color: #020617;
+    }
+    .btn-secondary {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 17px;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .snippet {
+      background: #020617;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 14px;
+      padding: 18px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: #a7f3d0;
+      overflow-x: auto;
+      margin-bottom: 28px;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+    }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="pill">Zero-Install Browser IDE • Built by Kamren Johnson</div>
+      <h1>CodeExpress Studio v7 <span>(Code Express)</span></h1>
+      <p class="lead">
+        Write games in plain-English <strong>ExpressLang (.exp)</strong>, render GPU raymarched 3D worlds, run offline Python 3 via Pyodide, and explore 25+ interactive coding tools—all directly inside your browser.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://codeexpress-studio-v7.surge.sh">Launch Full 25-App Studio →</a>
+        <a class="btn btn-secondary" href="https://github.com/kamrenjohnson-netizen/codeexpress-studio-v7">View GitHub Repository</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>⚡ ExpressLang (.exp) Compiler</h2>
+        <p>Write playable HTML5 games, neon themes, score counters, and 3D worlds in readable English commands that compile live in milliseconds.</p>
+      </article>
+      <article class="card">
+        <h2>🐉 GPU Raymarched 3D &amp; .glb Studio</h2>
+        <p>Real-time GLSL Signed Distance Field raymarching (3D Frost Dragon &amp; fractals), 3D-to-Sprite capture bridge, and PBR .glb asset tools.</p>
+      </article>
+      <article class="card">
+        <h2>🐍 Offline Python 3 &amp; K-12 Academy</h2>
+        <p>Run real Python 3 in the browser with zero server setup, alongside step-by-step interactive coding lessons designed for Chromebooks.</p>
+      </article>
+      <article class="card">
+        <h2>🏙️ Detroit Sim 3D &amp; Arcade Suite</h2>
+        <p>Explore playable 3D simulations, classic retro arcade templates, and instant one-click web app exports.</p>
+      </article>
+    </section>
+
+    <pre class="snippet"># Quick ExpressLang (app.exp) Example:
+neon theme
+score counter
+3d dragon
+snake game</pre>
+
+    <footer>
+      <p>Created by <strong>Kamren Johnson</strong> • <a href="https://codeexpress-studio-v7.surge.sh">codeexpress-studio-v7.surge.sh</a> • <a href="https://kamrenjohnson-netizen.github.io/codeexpress-studio-v7/sitemap.xml">Sitemap</a></p>
+    </footer>
+  </div>
+</body>
+</html>
